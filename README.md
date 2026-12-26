@@ -1,7 +1,9 @@
 # Mermaid_Experiments
+English | [简体中文](README.zh-CN.md)
+
 <img width="456" height="240" alt="mermaid_Idle" src="https://github.com/user-attachments/assets/e073385b-a92e-4079-b27c-13be2737aa91" />
 
-English | [简体中文](README.zh-CN.md)
+
 
 ## Transform into mermaids
 
