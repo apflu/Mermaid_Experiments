@@ -20,6 +20,8 @@ Drinking mindwipe spawns a rubber limb for mermaids, with plastics to repair.
 ## Prone, Climb and jump on land
 You move very slowly since you can only crawl. But somehow, the tail allows you to jump.
 
+## Multiplayer
+Currently requires CU: Together 5.5.x. Everyone needs the same version of this mod.
 
 ## Hovering mechanical arms
 
