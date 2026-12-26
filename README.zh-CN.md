@@ -1,4 +1,6 @@
 # 人鱼实验体
+[English](README.md) | 简体中文
+
 <img width="456" height="240" alt="mermaid_Idle" src="https://github.com/user-attachments/assets/e073385b-a92e-4079-b27c-13be2737aa91" />
 
 ## 化为人鱼
