@@ -28,7 +28,7 @@ You move very slowly since you can only crawl. But somehow, the tail allows you 
 ## Fins during interactions
 
 ## Install
-Install BepInEx 5 and drop EcgPlus.dll into BepInEx/plugins/
+Install BepInEx 5, then extract the zip into the game folder (you should end up with BepInEx/plugins/Mermaid/Mermaid.dll)
 
 ## License
 You may freely download and use this mod for personal play, including multiplayer, making videos, streams
